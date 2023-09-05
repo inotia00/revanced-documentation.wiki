@@ -35,12 +35,12 @@ adb install -r youtube-music.apk
 # Non-Root
 # For YouTube, use the option '--rip-lib' to remove the architecture (e.g. --rip-lib=x86 --rip-lib=x86_64 ...)
 
-java -jar revanced-cli-all.jar \
- -a youtube.apk \
+java -jar revanced-cli-all.jar patch \
  -c \
  -o revanced.apk \
  -m app-release-unsigned.apk \
- -b revanced-patches.jar
+ -b revanced-patches.jar \
+ youtube.apk
 
 
 # Root
@@ -49,15 +49,15 @@ java -jar revanced-cli-all.jar \
 # The option '-e' allows you to exclude patches (e.g. -e microg-support -e theme ...).
 # The option '-i' allows you to include patches (e.g. -i materialyou ...)
 
-java -jar revanced-cli-all.jar \
- -a youtube.apk \
+java -jar revanced-cli-all.jar patch \
  -c \
  -d device-name \
  -o revanced.apk \
  -m app-release-unsigned.apk \
  -b revanced-patches.jar \
  -e microg-support \
- --mount
+ --mount \
+ youtube.apk
 ```
 
 
