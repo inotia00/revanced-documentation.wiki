@@ -6,7 +6,7 @@ For the most part, expect patches to be released slower with focus on keeping th
 
 *Issue Center repository for bug reports/feedback has been opened again*
 
-# Here's the plan:
+# What to expect...
 
 YouTube:
 
