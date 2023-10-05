@@ -34,7 +34,7 @@ Common
 ### 3. Download [RVX Manager](https://github.com/inotia00/revanced-manager/releases/latest) from the github and install it on your device.
 
 
-### 4. Launch RVX Manager and click `Select an application`.
+### 4. Launch RVX Manager, click `Patcher` and then `Select an application`.
 
 ![1](https://github.com/inotia00/revanced-documentation/assets/108592928/22ca109b-abd6-4d1a-95e9-1576c0bcb205)
 
