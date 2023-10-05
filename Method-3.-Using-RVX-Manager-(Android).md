@@ -1,6 +1,6 @@
 Information
 ==
-### 1. This document is a guide on how to build ReVanced Extended using the RVX Manager.
+### 1. This document is a guide on how to build ReVanced Extended apps using the RVX Manager.
 
 
 ### 2. To use the RVX Manager, the following conditions must be met:
@@ -12,7 +12,7 @@ Information
 Common
 ==
 ### 0. If you are preparing to install in **ROOT environment**, follow the method below
-- remove all YouTube related modules
+- remove all YouTube / YT Music related modules
 - remove directories: `/data/adb/service.d`, `/data/adb/post-fs-data.d`, `/data/adb/revanced`
 - reboot device
 
