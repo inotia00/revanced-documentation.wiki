@@ -45,9 +45,9 @@ java -jar revanced-cli-all.jar patch \
 
 # Root
 # For YouTube, use the option '--rip-lib' to remove the architecture (e.g. --rip-lib=x86 --rip-lib=x86_64 ...)
-# In the case of YouTube you want to exlude the patch 'microg-support' with the option '-e'.
-# The option '-e' allows you to exclude patches (e.g. -e microg-support -e theme ...).
-# The option '-i' allows you to include patches (e.g. -i materialyou ...)
+# In the case of YouTube you want to exlude the patch 'MicroG support' with the option '-e'.
+# The option '-e' allows you to exclude patches (e.g. -e "MicroG support" -e "Theme" ...).
+# The option '-i' allows you to include patches (e.g. -i "MaterialYou" ...)
 
 java -jar revanced-cli-all.jar patch \
  -c \
@@ -55,7 +55,7 @@ java -jar revanced-cli-all.jar patch \
  -o revanced.apk \
  -m app-release-unsigned.apk \
  -b revanced-patches.jar \
- -e microg-support \
+ -e "MicroG support" \
  --mount \
  youtube.apk
 ```
