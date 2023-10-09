@@ -16,12 +16,16 @@ Common
 
 → YouTube Music
 
+※ For Reddit, all versions are supported
+
 
 ### 2. Download the supported version of YouTube / YouTube Music from APKMirror and **_install it on your device._**
 
 ![apkmirror2](https://github.com/inotia00/revanced-documentation/assets/108592928/48dd9182-7938-4e8e-a025-73327ff7a6a4)
 
 ※ You must download the `nodpi` version.
+
+※ **If you want to patch Reddit, DON'T INSTALL IT ON YOUR DEVICE**.
 
 ### 3. Extra: Include / Exclude patches
 - You can include or exclude all patches.
