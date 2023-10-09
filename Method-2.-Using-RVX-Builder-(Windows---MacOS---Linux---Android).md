@@ -8,9 +8,7 @@ Common
 ​
 ### 1. Check the [README.md](https://github.com/inotia00/revanced-patches/tree/revanced-extended#-json-format) of revanced-patches for supported YouTube versions
 
-![support_version](https://github.com/inotia00/revanced-documentation/assets/108592928/4d246d7d-9528-4691-b9d2-003a85a2d627)
-
-※ For YouTube Music, all versions are supported
+![support_version](https://github.com/inotia00/revanced-documentation/assets/108592928/70218044-5fb6-47f1-81f6-d67b6bfed33c)
 ​
 
 ### 2. Download the supported version of YouTube / YouTube Music from APKMirror and **_install it on your device._**
