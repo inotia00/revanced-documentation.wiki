@@ -54,7 +54,7 @@ Do not install APK downloaded from APKMirror on your device.
 ![1](https://github.com/inotia00/revanced-documentation/assets/108592928/5be0a6de-32c6-419b-886e-ff33b4c5f391)
 
 
-### 4-1. If you want to patch YouTube or YouTube Music and are using ROOT environment
+### 4-1. If you want to build YouTube(ROOT) or YouTube Music(ROOT)
 
 ![2-1](https://github.com/inotia00/revanced-documentation/assets/108592928/1c3f3f4c-5bc6-4acc-b7f2-cf73eb8d8eb9)
 
@@ -64,7 +64,7 @@ If you are building YouTube or YouTube Music in a ROOT environment, click the ca
 
 ![2-2](https://github.com/inotia00/revanced-documentation/assets/108592928/5c901167-2897-4309-975f-d50c2764760a)
 
-If you want to build Reddit, or YouTube or YouTube Music in a NON-ROOT environment,
+If you want to build Reddit, or YouTube(NON-ROOT) or YouTube Music(NON-ROOT),
 Click the 'Storage' button at the bottom right and select the APK downloaded from APKMirror.
 
 
