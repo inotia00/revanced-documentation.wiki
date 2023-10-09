@@ -17,37 +17,60 @@ Common
 - reboot device
 
 ​
-### 1. Check the [README.md](https://github.com/inotia00/revanced-patches/tree/revanced-extended#-json-format) of revanced-patches for supported YouTube / YT Music version.
+### 1. Check the [README.md](https://github.com/inotia00/revanced-patches/tree/revanced-extended#-json-format) of revanced-patches for supported versions
 
-![support_version](https://github.com/inotia00/revanced-documentation/assets/108592928/4d246d7d-9528-4691-b9d2-003a85a2d627)
+![support_version](https://github.com/inotia00/revanced-documentation/assets/108592928/70218044-5fb6-47f1-81f6-d67b6bfed33c)
+
+→ YouTube
+
+![support_version_music](https://github.com/inotia00/revanced-documentation/assets/108592928/ac402c46-44c3-4968-bbc1-75435c8397ff)
+
+→ YouTube Music
 
 ※ For Reddit, all versions are supported
 ​
 
-### 2. Download the supported version of YouTube / YouTube Music / Reddit from APKMirror and **_install it on your device._**
+### 2. Download the supported version of YouTube / YouTube Music / Reddit from APKMirror.
 
 ![apkmirror2](https://github.com/inotia00/revanced-documentation/assets/108592928/48dd9182-7938-4e8e-a025-73327ff7a6a4)
 
 ※ You must download the `nodpi` version and the architecture must be compatible with your device.
 
 
-### 3. Download [RVX Manager](https://github.com/inotia00/revanced-manager/releases/latest) from the github and install it on your device.
+### 2-1. When you try to build YouTube/YouTube Music
 
+Install the APK downloaded from APKMirror on your device.
+
+### 2-1. When you try to build Reddit
+
+Do not install APK downloaded from APKMirror on your device.
+
+### 3. Download RVX Manager from the github and install it on your device.
+
+[Download RVX Manager](https://github.com/inotia00/revanced-manager/releases/latest)
 
 ### 4. Launch RVX Manager, click `Patcher` and then `Select an application`.
 
-![1](https://github.com/inotia00/revanced-documentation/assets/108592928/22ca109b-abd6-4d1a-95e9-1576c0bcb205)
+![1](https://github.com/inotia00/revanced-documentation/assets/108592928/5be0a6de-32c6-419b-886e-ff33b4c5f391)
 
 
-### 5. Click the card for the application you installed in step 2.
+### 4-1. If you want to patch YouTube or YouTube Music and are using ROOT environment
 
-![2-1](https://github.com/inotia00/revanced-documentation/assets/84587632/1e169e2c-4cda-4799-aa9e-11a42c31c939)
+![2-1](https://github.com/inotia00/revanced-documentation/assets/108592928/1c3f3f4c-5bc6-4acc-b7f2-cf73eb8d8eb9)
+
+If you are building YouTube or YouTube Music in a ROOT environment, click the card for the application you installed.
+
+### 4-2. In other cases
+
+![2-2](https://github.com/inotia00/revanced-documentation/assets/108592928/5c901167-2897-4309-975f-d50c2764760a)
+
+If you want to build Reddit, or YouTube or YouTube Music in a NON-ROOT environment,
+Click the 'Storage' button at the bottom right and select the APK downloaded from APKMirror.
 
 
+### 5. Click `Selected patches` and include or exclude the patches you want
 
-### 6. Click `Selected patches` and include or exclude the patches you want
-
-![3-1](https://github.com/inotia00/revanced-documentation/assets/108592928/6c0bcd02-93e6-44eb-abeb-30ab1e3081cb)
+![5](https://github.com/inotia00/revanced-documentation/assets/108592928/810f069f-fd10-42f8-9244-6bc0dcac6f25)
 
 - If you don't know what to decide, just click the `Default` button
 
@@ -67,6 +90,7 @@ When patching, **include** the following patches
 
 
 ROOT environment
+
 ==
 When patching, **exclude** the following patches
 
