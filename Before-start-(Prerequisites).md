@@ -12,18 +12,26 @@ Common
 - reboot device
 
 ​
-### 1. Check the [README.md](https://github.com/inotia00/revanced-patches/tree/revanced-extended#-json-format) of revanced-patches for supported YouTube versions
+### 1. Check the [README.md](https://github.com/inotia00/revanced-patches/tree/revanced-extended#-json-format) of revanced-patches for supported versions
 
-![support_version](https://github.com/inotia00/revanced-documentation/assets/108592928/4d246d7d-9528-4691-b9d2-003a85a2d627)
+![support_version](https://github.com/inotia00/revanced-documentation/assets/108592928/70218044-5fb6-47f1-81f6-d67b6bfed33c)
 
-※ For YouTube Music, all versions are supported
-​
+→ YouTube
+
+![support_version_music](https://github.com/inotia00/revanced-documentation/assets/108592928/ac402c46-44c3-4968-bbc1-75435c8397ff)
+
+→ YouTube Music
+
+※ For Reddit, all versions are supported
+
 
 ### 2. Download the supported version of YouTube / YouTube Music from APKMirror and **_install it on your device._**
 
 ![apkmirror2](https://github.com/inotia00/revanced-documentation/assets/108592928/48dd9182-7938-4e8e-a025-73327ff7a6a4)
 
 ※ You must download the `nodpi` version.
+
+※ **If you want to patch Reddit, DON'T INSTALL IT ON YOUR DEVICE**.
 
 ### 3. Extra: Include / Exclude patches
 - You can include or exclude all patches.
