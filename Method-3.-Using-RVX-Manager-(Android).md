@@ -90,7 +90,6 @@ When patching, **include** the following patches
 
 
 ROOT environment
-
 ==
 When patching, **exclude** the following patches
 
