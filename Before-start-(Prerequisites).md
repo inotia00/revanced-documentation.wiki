@@ -14,11 +14,12 @@ Common
 ​
 ### 1. Check the [README.md](https://github.com/inotia00/revanced-patches/tree/revanced-extended#-json-format) of revanced-patches for supported versions
 
-![support_version](https://github.com/inotia00/revanced-documentation/assets/108592928/70218044-5fb6-47f1-81f6-d67b6bfed33c)
+![support_version](https://github.com/inotia00/revanced-documentation/assets/108592928/f200cbb9-c551-4b64-9a4b-0d22212781a3)
 
 → YouTube
 
-![support_version_music](https://github.com/inotia00/revanced-documentation/assets/108592928/ac402c46-44c3-4968-bbc1-75435c8397ff)
+![support_version_music](https://github.com/inotia00/revanced-documentation/assets/108592928/04d49bf8-ddae-44c6-ae56-bdc989ceba15)
+uTube
 
 → YouTube Music
 
