@@ -19,7 +19,6 @@ Common
 → YouTube
 
 ![support_version_music](https://github.com/inotia00/revanced-documentation/assets/108592928/04d49bf8-ddae-44c6-ae56-bdc989ceba15)
-uTube
 
 → YouTube Music
 
