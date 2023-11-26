@@ -39,6 +39,8 @@ java -jar revanced-cli-all.jar patch \
  -c \
  -o revanced.apk \
  -m app-release-unsigned.apk \
+ -r revanced-resource-cache \
+ --options options.json \
  -b revanced-patches.jar \
  youtube.apk
 
@@ -54,6 +56,8 @@ java -jar revanced-cli-all.jar patch \
  -d device-name \
  -o revanced.apk \
  -m app-release-unsigned.apk \
+ -r revanced-resource-cache \
+ --options options.json \
  -b revanced-patches.jar \
  -e "MicroG support" \
  --mount \
