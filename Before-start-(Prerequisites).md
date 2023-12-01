@@ -14,13 +14,13 @@ Common
 ​
 ### 1. Check the [README.md](https://github.com/inotia00/revanced-patches/tree/revanced-extended#-json-format) of revanced-patches for supported versions
 
-![support_version](https://github.com/inotia00/revanced-documentation/assets/108592928/f200cbb9-c551-4b64-9a4b-0d22212781a3)
+![support_version](https://github.com/inotia00/revanced-documentation/assets/108592928/59482905-b4b8-49b8-998e-5d27bd599eec)
 
 → YouTube
 
-![support_version_music](https://github.com/inotia00/revanced-documentation/assets/108592928/04d49bf8-ddae-44c6-ae56-bdc989ceba15)
+![support_version_music](https://github.com/inotia00/revanced-documentation/assets/108592928/8631350f-1aa4-478a-b2eb-5e88a9fcf974)
 
-→ YouTube Music
+→ YouTube Music (All versions after `6.21.52` are compatible)
 
 ※ For Reddit, all versions are supported
 
