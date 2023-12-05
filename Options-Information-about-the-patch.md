@@ -15,7 +15,7 @@ Using CLI: `-e "MicroG support"`
 ### If you wants Custom App Icon:
 - Don't Select Custom Branding Icon YouTube / Custom Branding Icon YouTube Music
 
-Using CLI: `-e "Custom branding icon YouTube"` `-e "Custom branding icon YouTube Music"`
+Using CLI: `-i "Custom branding icon YouTube"` `-i "Custom branding icon YouTube Music"`
 
 ※ You can change the app icon directly by opening `options.json` in an editor. (Available values: `MMT`, `Revancify Blue`, `Revancify Red`, and you can also enter the absolute path where the icon file exists.)
 
