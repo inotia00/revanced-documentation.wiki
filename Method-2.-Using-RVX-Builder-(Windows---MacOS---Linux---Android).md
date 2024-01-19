@@ -12,9 +12,9 @@ Common
 
 → YouTube
 
-![support_version_music](https://github.com/inotia00/revanced-documentation/assets/108592928/8631350f-1aa4-478a-b2eb-5e88a9fcf974)
+![support_version_music](https://github.com/inotia00/revanced-documentation/assets/108592928/00fa30c0-795b-473f-87b2-1940b8a22103)
 
-→ YouTube Music (All versions after `6.21.52` are compatible)
+→ YouTube Music
 
 ※ For Reddit, all versions are supported
 
