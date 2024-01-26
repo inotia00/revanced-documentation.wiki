@@ -14,7 +14,7 @@ Common
 ​
 ### 1. Check the [README.md](https://github.com/inotia00/revanced-patches/tree/revanced-extended#-json-format) of revanced-patches for supported versions
 
-![support_version](https://github.com/inotia00/revanced-documentation/assets/108592928/59482905-b4b8-49b8-998e-5d27bd599eec)
+![support_version_youtube](https://github.com/inotia00/revanced-documentation/assets/108592928/e5667f35-70db-4230-afda-f2c35277539f)
 
 → YouTube
 
@@ -22,8 +22,9 @@ Common
 
 → YouTube Music
 
-※ For Reddit, all versions are supported
+![support_version_reddit](https://github.com/inotia00/revanced-documentation/assets/108592928/760ee145-a581-4ce9-bd81-20bbd945d8f0)
 
+→ Reddit
 
 ### 2. Download the supported version of YouTube / YouTube Music from APKMirror and **_install it on your device._**
 
