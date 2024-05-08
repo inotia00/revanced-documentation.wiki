@@ -1,6 +1,6 @@
 About
 ==
-Starting from Reddit 2024.18.0, [APKTool does not support resource decoding due to resource obfuscation.](https://github.com/ReVanced/revanced-patches/issues/3099)
+Starting from Reddit 2024.18.0, [APKTool does not support decoding due to resource obfuscation.](https://github.com/ReVanced/revanced-patches/issues/3099)
 
 Currently, the only workaround is to use ARSCLib to skip decoding of obfuscated resources.
 
