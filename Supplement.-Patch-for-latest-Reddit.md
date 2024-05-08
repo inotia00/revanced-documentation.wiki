@@ -33,3 +33,5 @@ java -jar revanced-cli-all.jar patch \
  --options options.json \
  -b revanced-patches.jar
 ```
+
+3. Move to the `revanced` directory and install `base.apk`
