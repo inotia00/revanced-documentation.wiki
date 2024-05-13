@@ -26,7 +26,7 @@ adb shell exit
 
 2. Run the CLI
 ```
-java -jar revanced-cli-all.jar patch \
+java -jar revanced-cli-all.jar \
  -a reddit.apk \
  -o revanced \
  -m app-release-unsigned.apk \
