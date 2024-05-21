@@ -12,9 +12,9 @@ Patches that need to be included or excluded depending on the situation
 
 ### If you want the ROOT version:
 
-- Don't Select MicroG Support
+- Don't Select GmsCore support
 
-Using CLI: `-e "MicroG support"`
+Using CLI: `-e "GmsCore support"`
 
 ### If you want Custom App Icon:
 
