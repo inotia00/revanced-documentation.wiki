@@ -88,14 +88,14 @@ NON-ROOT environment
 ==
 When patching, **include** the following patches
 
-- **`MicroG Support`**
+- **`GmsCore support`**
 
 
 ROOT environment
 ==
 When patching, **exclude** the following patches
 
-- **`MicroG Support`**
+- **`GmsCore support`**
 
 
 I recommend installing the [Detach Magisk module](https://forum.xda-developers.com/t/module-detach3-detach-market-links.3447494/) after patching.
