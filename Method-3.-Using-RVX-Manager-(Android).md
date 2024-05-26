@@ -5,7 +5,7 @@ Information
 
 ### 2. To use the RVX Manager, the following conditions must be met:
 - Your device must use the arm64-v8a architecture.
-- Your device must be running Android 8.0+
+- Your device must be running Android 8.0+.
 
 
 
@@ -36,7 +36,7 @@ Common
 
 ![APKMIRROR](https://github.com/inotia00/revanced-documentation/assets/108592928/7ae93e7a-34f9-4780-8ce9-6c1e4da2ab31)
 
-※ You must download the `nodpi` version and the architecture must be compatible with your device.
+※ You must download the `nodpi` variant, and the architecture must be compatible with the device you plan to install the patched APK on.
 
 
 ### 2-1. When you try to build YouTube/YouTube Music
@@ -47,7 +47,7 @@ Install the APK downloaded from APKMirror on your device.
 
 Do not install APK downloaded from APKMirror on your device.
 
-### 3. Download RVX Manager from the github and install it on your device.
+### 3. Download RVX Manager from GitHub and install it on your device.
 
 [Download RVX Manager](https://github.com/inotia00/revanced-manager/releases/latest)
 
@@ -81,19 +81,19 @@ Click the 'Storage' button at the bottom right and select the APK downloaded fro
 
 ※ Read [this document](https://github.com/inotia00/revanced-documentation/wiki/Options-Information-about-the-patch) for a list of patches you can include or exclude.
 
-※ Read [this document](https://github.com/ReVanced-Extended-Community/Patches-Documentation) to see a screenshot of each patch
+※ Read [this document](https://github.com/ReVanced-Extended-Community/Patches-Documentation) to see a screenshot of each patch.
 
 
 NON-ROOT environment
 ==
-When patching, **include** the following patches
+When patching, **include** the following patches:
 
 - **`GmsCore support`**
 
 
 ROOT environment
 ==
-When patching, **exclude** the following patches
+When patching, **exclude** the following patches:
 
 - **`GmsCore support`**
 
