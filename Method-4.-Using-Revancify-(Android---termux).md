@@ -33,9 +33,9 @@ Select `inotia00`
 
 ![3](https://user-images.githubusercontent.com/108592928/221591977-447ff291-5738-419d-bd78-1479da3750c7.png)
 
-If you are patching in a ROOT environment, you should exclude the `microg-support` patch.
+If you are patching in a ROOT environment, you should exclude the `GmsCore support` patch.
 
-If you are patching in a NON-ROOT environment, you should include the `microg-support` patch.
+If you are patching in a NON-ROOT environment, you should include the `GmsCore support` patch.
 
 ![4](https://user-images.githubusercontent.com/108592928/221592020-50b71f53-8064-461f-8603-6ac596e29793.png)
 
@@ -45,7 +45,7 @@ If you are patching in a NON-ROOT environment, you should include the `microg-su
 
 ![5](https://user-images.githubusercontent.com/108592928/221592758-f54983c3-5046-43a1-b2b5-8cfd7a8b8573.png)
 
-From the Version Selection Menu, choose the version labeled '[SUPPORTED]'.
+From the Version Selection Menu, choose the version labeled '[RECOMMENDED]'.
 
 ![6](https://user-images.githubusercontent.com/108592928/221592769-62cdb522-cdb0-44f0-a40a-a5809dfddde4.png)
 
