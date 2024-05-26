@@ -76,7 +76,7 @@ Click the 'Storage' button at the bottom right and select the APK downloaded fro
 
 - If you don't know what to decide, just click the `Default` button
 
-- When selected, click the `Done` button
+- When selected, click the `Done` button, and then the `Patch` button
 
 
 ※ Read [this document](https://github.com/inotia00/revanced-documentation/wiki/Options-Information-about-the-patch) for a list of patches you can include or exclude.
