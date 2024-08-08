@@ -1,3 +1,1 @@
-# ReVanced Extended is currently active.
-
-Please refer to the [release notes](https://github.com/inotia00/revanced-patches/releases/latest) on revanced-patches
+## This wiki has been moved to [here](https://github.com/inotia00/revanced-documentation#readme).
